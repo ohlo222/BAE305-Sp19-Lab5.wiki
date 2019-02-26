@@ -29,12 +29,12 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 
 ### Analog Read Serial Modifications
 #### Reading Volts
-1) Use the same circuit 
+1) The same circuit will be used as the previous step.
 
 ![lab5-analogreadserialboard1](https://user-images.githubusercontent.com/46691734/53383887-0b815f80-3947-11e9-9e1f-c86ab71e1554.jpg)
 
 #### Reading Pins A0 and A1
-1) 
+1) For this step, use two potentiometers and place them in parallel, connecting one to A0 and the other to A1.
 
 ![lab5-analogreadserialboard2](https://user-images.githubusercontent.com/46691734/53383948-42f00c00-3947-11e9-84b7-b12d6f6f45e8.jpg)⋅⋅
 
