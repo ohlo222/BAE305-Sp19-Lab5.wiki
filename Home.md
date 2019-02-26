@@ -77,7 +77,7 @@ Afterwards we edited the code so that it would be reading from A1 instead of A0,
 <img width="313" alt="lab5-digitalreadserial" src="https://user-images.githubusercontent.com/46691734/53382394-26050a00-3942-11e9-8cf7-8518830fddc3.PNG">
 
 ### Digital Read Serial LED
-1) Run the following code in arduino.
+1) Run the following code in arduino. For this step, we added the LED back into our circuit. This time, we modified our code so it would read input from the Arduino where the LED was entered. 
 
 <img width="364" alt="lab5-digitalreadserialled3" src="https://user-images.githubusercontent.com/46691734/53382661-0c17f700-3943-11e9-9362-fec4076ce3ba.PNG">⋅⋅
 
