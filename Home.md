@@ -15,7 +15,7 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 - Circuit wires
 
 # Assembly Procedures
-## Blink
+### Blink
 
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
