@@ -8,7 +8,9 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 - Potentiometer
 - Arduino board
 - Breadboard
-- 
+- Op amp
+- LED
+- 220 ohm resistor
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
