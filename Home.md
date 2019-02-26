@@ -28,8 +28,12 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 1) 
 
 #### Reading Pins A0 and A1
+1) 
 
 ### Digital Read Serial
+1)
+
+<img width="313" alt="lab5-digitalreadserial" src="https://user-images.githubusercontent.com/46691734/53382394-26050a00-3942-11e9-8cf7-8518830fddc3.PNG">
 
 ### Digital Read Serial LED
 
