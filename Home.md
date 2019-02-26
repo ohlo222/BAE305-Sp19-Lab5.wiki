@@ -2,11 +2,13 @@
 
 # By: Olivia Lohre and Chrissy Witt
 # Summary
-The goal of this lab is to explore and get to the functions associated with Arduino. Throughout the course of this lab, a variety of tasks are asked that will demonstrate coding and circuit building applications. The outcome of each task resulted in a functional board with the ability to either provide a set of output voltages or a physical change such as 
+The goal of this lab is to explore and get to the functions associated with Arduino. Throughout the course of this lab, a variety of tasks are asked that will demonstrate coding and circuit building applications. The outcome of each task resulted in a functional board with the ability to either provide a set of output voltages or a physical demonstration shown by a LED.
 
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
+- Potentiometer
+- Arduino board
+- Breadboard
+- 
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
