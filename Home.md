@@ -63,16 +63,16 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 1) Run the following code in arduino. We opened the Blink program and downloaded it to the Arduino. When ran, this prompted the LED light to begin blinking. The two sections of this program were setup and loop. Setup initialized the variables, while loop created the endless cycle that cause the LED to flash on and off every other second.<img width="260" alt="lab5-blink2" src="https://user-images.githubusercontent.com/46691734/53383086-5e0d4c80-3944-11e9-8d7c-717768b1f2bc.PNG">
 
 ### Analog Read Serial
-1) Run the following code in arduino. For this program, we had to add a potentiometer into our circuit. We began turning the switch on the potentiometer to adjust the resistance produced. Afterwards we edited the code so that it would be reading from A1 instead of A0, and then eventually reading from both. We achieved this by looking up code and how to manipulate it.<img width="444" alt="lab5-analogreadserial" src="https://user-images.githubusercontent.com/46691734/53383159-9b71da00-3944-11e9-9005-a99cad09562b.PNG">
+1) Run the following code in arduino. For this program, we had to add a potentiometer into our circuit. We began turning the switch on the potentiometer to adjust the resistance produced. <img width="444" alt="lab5-analogreadserial" src="https://user-images.githubusercontent.com/46691734/53383159-9b71da00-3944-11e9-9005-a99cad09562b.PNG">
 
 ### Analog Read Serial Modifications
 
 #### Reading Volts
 
 #### Reading Pins A0 and A1
-
+Afterwards we edited the code so that it would be reading from A1 instead of A0, and then eventually reading from both. We achieved this by looking up code and how to manipulate it.
 ### Digital Read Serial
-1) Run the following code in arduino.
+1) Run the following code in arduino. For this program, we got some control over the communication between our Arduino and the USB (computer). Our Arduino read a "0" when the attached button was pushed and "1" when it was not. Once read, it reported the information back to our computer as a decimal.
 
 <img width="313" alt="lab5-digitalreadserial" src="https://user-images.githubusercontent.com/46691734/53382394-26050a00-3942-11e9-8cf7-8518830fddc3.PNG">
 
