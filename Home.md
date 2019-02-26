@@ -24,8 +24,14 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 2) Run wires from the three pins on the potentiometer to the following pins on the arduino: 5V, A0 and GND.
 
 ### Analog Read Serial Modifications
+#### Reading Volts
+1) 
+
+#### Reading Pins A0 and A1
 
 ### Digital Read Serial
+
+### Digital Read Serial LED
 
 ### Analog In-Out Serial
 
