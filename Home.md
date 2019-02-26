@@ -43,6 +43,11 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 <img width="317" alt="lab5-digitalreadserialled2" src="https://user-images.githubusercontent.com/46691734/53382553-b17e9b00-3942-11e9-9a0c-b3b8ccb995dd.PNG">
 
 ### Analog In-Out Serial
+1)
+
+<img width="618" alt="lab5-analoginoutserial1" src="https://user-images.githubusercontent.com/46691734/53382940-e17a6e00-3943-11e9-813d-65d79242a361.PNG">⋅⋅
+
+<img width="391" alt="lab5-analoginoutserial2" src="https://user-images.githubusercontent.com/46691734/53382971-0242c380-3944-11e9-9fe9-43b426e32658.PNG">
 
 # Test Equipment
 - Computer for Arduino code
