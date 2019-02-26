@@ -93,7 +93,8 @@ Afterwards we edited the code so that it would be reading from A1 instead of A0,
 <img width="391" alt="lab5-analoginoutserial2" src="https://user-images.githubusercontent.com/46691734/53382971-0242c380-3944-11e9-9fe9-43b426e32658.PNG">
 
 # Test Results
-What are your results? 
+The result of each circuit is described above in the 'Test Procedure' section as each circuit did what it was intended to do. With the two circuits requiring output voltages, the numbers are shown in the provided pictures.
+ 
 # Discussion
 In the Arduino programs, there are different sections in each program. One section includes the declarations, which is a way of naming and storing values to be used later in the program. The setup of the program initializes the different variables so they can be used to receive output. The loop section tests a condition to see if the condition is true or not and then makes a decision on what to do next from there depending on the requirements of the program.
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
