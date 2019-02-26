@@ -1,1 +1,26 @@
-[Lab5-AnalogInOutSerial.pdf](https://github.com/ohlo222/BAE305-Sp19-Lab5/files/2903170/Lab5-AnalogInOutSerial.pdf)
+# Lab 5 - Microcontrollers
+
+# By: Olivia Lohre and Chrissy Witt
+# Summary
+The goal of this lab is to explore and get to the functions associated with Arduino. Throughout the course of this lab, a variety of tasks are asked that will demonstrate coding and circuit building applications. The outcome of each task resulted in a functional board with the ability to either provide a set of output voltages or a physical change such as 
+
+Lab goal; summary of work performed; summary of outcome
+Lab 1 will be somewhat different since this is an introduction to the equipment.
+# Materials
+List materials used in the lab (not the testing equipment, but that used to build the lab project)
+# Assembly Procedures
+Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
+You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
+1. This is step 1.
+2. This is step 2.
+3. This is step 3.
+I am now including an image as an example: 
+![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+# Test Equipment
+List multimeters and other equipment used for testing and creating results.
+# Test Procedures
+How did you test the system to get your results
+# Test Results
+What are your results?
+# Discussion
+Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
