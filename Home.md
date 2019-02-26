@@ -18,7 +18,8 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 ### Blink
 1) Using the breadboard and 
 
-![30%](https://www.arduino.cc/en/uploads/Tutorial/ExampleCircuit_bb.png)
+![lab5-blink](https://user-images.githubusercontent.com/46691734/53380813-a4f74400-393c-11e9-82c2-a7eb82772bdd.png)
+
 
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
