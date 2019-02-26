@@ -69,6 +69,12 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 
 <img width="444" alt="lab5-analogreadserial" src="https://user-images.githubusercontent.com/46691734/53383159-9b71da00-3944-11e9-9005-a99cad09562b.PNG">
 
+### Analog Read Serial Modifications
+
+#### Reading Volts
+
+#### Reading Pins A0 and A1
+
 ### Digital Read Serial
 1) Run the following code in arduino.
 
