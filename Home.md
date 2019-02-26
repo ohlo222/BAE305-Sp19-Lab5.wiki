@@ -19,6 +19,8 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 1) Using the breadboard and arduino, connect the negative (shorter) side of the LED to the GND and the positive (longer) side to the breadboard. 
 2) Connect the 220 ohm resistor between the positive side of the LED and digital pin number 13. 
 
+![lab5-blinkboard](https://user-images.githubusercontent.com/46691734/53383691-80a06500-3946-11e9-9a7b-1f377d9fd1cf.jpg)
+
 ### Analog Read Serial
 1) Using the breadboard, connect the potentiomenter.
 2) Run wires from the three pins on the potentiometer to the following pins on the arduino: 5V, A0 and GND.
