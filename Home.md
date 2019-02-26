@@ -41,7 +41,7 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 ![lab5-analoginoutserial3](https://user-images.githubusercontent.com/46691734/53383950-45eafc80-3947-11e9-89ef-a0683e44ab25.jpg)
 
 ### Digital Read Serial
-1) Connecting
+1) Connect a push button to the arduino and have the two prongs leading to a resistor and extra wire.
 
 ![lab5-digitalreadserialboard](https://user-images.githubusercontent.com/46691734/53384082-b2fe9200-3947-11e9-9e75-4221e3f06855.jpg)
 
