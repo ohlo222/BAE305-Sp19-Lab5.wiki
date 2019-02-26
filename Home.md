@@ -46,12 +46,14 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 ![lab5-digitalreadserialboard](https://user-images.githubusercontent.com/46691734/53384082-b2fe9200-3947-11e9-9e75-4221e3f06855.jpg)
 
 ### Digital Read Serial LED
-1)
+1) Use the same circuit as the previous task except add a LED between the extra wire and ground while connecting the negative side to pin D13.
 
 ![lab5-digitalreadserialboardled](https://user-images.githubusercontent.com/46691734/53384108-c6116200-3947-11e9-8c69-4e3d3aded077.jpg)
 
 ### Analog In-Out Serial
-1)
+1) This circuit includes both the potentiometer and the LED. The potentiometer pins are connected to the 5V, A0 and GND respectively. 
+2) The resistor is then connected to the GND on the negative side and the 220 ohm resistor on the positive side. 
+3) The resistor is then connected to the D9 pin on the arduino.
 
 ![lab5-analoginoutserialboard](https://user-images.githubusercontent.com/46691734/53384118-cf023380-3947-11e9-846e-beea50c86b47.jpg)
 
