@@ -11,17 +11,19 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 - Op amp
 - LED
 - 220 ohm resistor
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+- 10k ohm resistor
+- Circuit wires
+
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. This is step 1.
 2. This is step 2.
 3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+- Computer for Arduino code
+
 # Test Procedures
 How did you test the system to get your results
 # Test Results
