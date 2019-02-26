@@ -38,7 +38,7 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 ### Digital Read Serial LED
 1)
 
-<img width="364" alt="lab5-digitalreadserialled1" src="https://user-images.githubusercontent.com/46691734/53382621-edb1fb80-3942-11e9-9771-0cdb9cab0e23.PNG">
+<img width="364" alt="lab5-digitalreadserialled3" src="https://user-images.githubusercontent.com/46691734/53382661-0c17f700-3943-11e9-9362-fec4076ce3ba.PNG">
 
 <img width="317" alt="lab5-digitalreadserialled2" src="https://user-images.githubusercontent.com/46691734/53382553-b17e9b00-3942-11e9-9a0c-b3b8ccb995dd.PNG">
 
