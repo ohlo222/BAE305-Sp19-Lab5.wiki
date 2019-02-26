@@ -33,48 +33,40 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 ### Digital Read Serial
 1)
 
-<img width="313" alt="lab5-digitalreadserial" src="https://user-images.githubusercontent.com/46691734/53382394-26050a00-3942-11e9-8cf7-8518830fddc3.PNG">
-
 ### Digital Read Serial LED
 1)
 
-<img width="364" alt="lab5-digitalreadserialled3" src="https://user-images.githubusercontent.com/46691734/53382661-0c17f700-3943-11e9-9362-fec4076ce3ba.PNG">⋅⋅
-
-<img width="317" alt="lab5-digitalreadserialled2" src="https://user-images.githubusercontent.com/46691734/53382553-b17e9b00-3942-11e9-9a0c-b3b8ccb995dd.PNG">
-
 ### Analog In-Out Serial
 1)
-
-<img width="618" alt="lab5-analoginoutserial1" src="https://user-images.githubusercontent.com/46691734/53382940-e17a6e00-3943-11e9-813d-65d79242a361.PNG">⋅⋅
-
-<img width="391" alt="lab5-analoginoutserial2" src="https://user-images.githubusercontent.com/46691734/53382971-0242c380-3944-11e9-9fe9-43b426e32658.PNG">
 
 # Test Equipment
 - Computer for Arduino code
 
 # Test Procedures
 ### Blink
+1) Run the following code in arduino.
 
 <img width="260" alt="lab5-blink2" src="https://user-images.githubusercontent.com/46691734/53383086-5e0d4c80-3944-11e9-8d7c-717768b1f2bc.PNG">
 
 ### Analog Read Serial
+1) Run the following code in arduino.
 
 <img width="444" alt="lab5-analogreadserial" src="https://user-images.githubusercontent.com/46691734/53383159-9b71da00-3944-11e9-9005-a99cad09562b.PNG">
 
 ### Digital Read Serial
-1)
+1) Run the following code in arduino.
 
 <img width="313" alt="lab5-digitalreadserial" src="https://user-images.githubusercontent.com/46691734/53382394-26050a00-3942-11e9-8cf7-8518830fddc3.PNG">
 
 ### Digital Read Serial LED
-1)
+1) Run the following code in arduino.
 
 <img width="364" alt="lab5-digitalreadserialled3" src="https://user-images.githubusercontent.com/46691734/53382661-0c17f700-3943-11e9-9362-fec4076ce3ba.PNG">⋅⋅
 
 <img width="317" alt="lab5-digitalreadserialled2" src="https://user-images.githubusercontent.com/46691734/53382553-b17e9b00-3942-11e9-9a0c-b3b8ccb995dd.PNG">
 
 ### Analog In-Out Serial
-1)
+1) Run the following code in arduino.
 
 <img width="618" alt="lab5-analoginoutserial1" src="https://user-images.githubusercontent.com/46691734/53382940-e17a6e00-3943-11e9-813d-65d79242a361.PNG">⋅⋅
 
