@@ -23,11 +23,20 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 1) Using the breadboard, connect the potentiomenter.
 2) Run wires from the three pins on the potentiometer to the following pins on the arduino: 5V, A0 and GND.
 
+### Analog Read Serial Modifications
+
+### Digital Read Serial
+
+### Analog In-Out Serial
+
 # Test Equipment
 - Computer for Arduino code
 
 # Test Procedures
-1) Run the "Blink" code in the basics 
+1) Run the "Blink" code in the basic arduino built-in examples.
+2) Run the "Analog Read Serial" code in the basic arduino built-in examples.
+
+
 # Test Results
 What are your results?
 # Discussion
