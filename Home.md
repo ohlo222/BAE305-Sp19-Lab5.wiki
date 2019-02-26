@@ -29,7 +29,7 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 
 ### Analog Read Serial Modifications
 #### Reading Volts
-1) 
+1) Use the same circuit 
 
 ![lab5-analogreadserialboard1](https://user-images.githubusercontent.com/46691734/53383887-0b815f80-3947-11e9-9e1f-c86ab71e1554.jpg)
 
