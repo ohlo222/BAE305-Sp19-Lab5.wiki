@@ -36,6 +36,10 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 #### Reading Pins A0 and A1
 1) 
 
+![lab5-analogreadserialboard2](https://user-images.githubusercontent.com/46691734/53383948-42f00c00-3947-11e9-84b7-b12d6f6f45e8.jpg)⋅⋅
+
+![lab5-analoginoutserial3](https://user-images.githubusercontent.com/46691734/53383950-45eafc80-3947-11e9-89ef-a0683e44ab25.jpg)
+
 ### Digital Read Serial
 1)
 
