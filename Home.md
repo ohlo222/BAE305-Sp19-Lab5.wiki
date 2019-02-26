@@ -25,6 +25,8 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 1) Using the breadboard, connect the potentiomenter.
 2) Run wires from the three pins on the potentiometer to the following pins on the arduino: 5V, A0 and GND.
 
+<img width="444" alt="lab5-analogreadserial" src="https://user-images.githubusercontent.com/46691734/53383159-9b71da00-3944-11e9-9005-a99cad09562b.PNG">
+
 ### Analog Read Serial Modifications
 #### Reading Volts
 1) 
