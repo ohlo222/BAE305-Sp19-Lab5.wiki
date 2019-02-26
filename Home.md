@@ -1,1 +1,1 @@
-Welcome to the BAE305-Sp19-Lab5 wiki!
+[Lab5-AnalogInOutSerial.pdf](https://github.com/ohlo222/BAE305-Sp19-Lab5/files/2903170/Lab5-AnalogInOutSerial.pdf)
