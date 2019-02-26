@@ -36,6 +36,11 @@ The goal of this lab is to explore and get to the functions associated with Ardu
 <img width="313" alt="lab5-digitalreadserial" src="https://user-images.githubusercontent.com/46691734/53382394-26050a00-3942-11e9-8cf7-8518830fddc3.PNG">
 
 ### Digital Read Serial LED
+1)
+
+<img width="212" alt="lab5-digitalreadserialled1" src="https://user-images.githubusercontent.com/46691734/53382548-ac215080-3942-11e9-8804-c123180d7774.PNG">
+
+<img width="317" alt="lab5-digitalreadserialled2" src="https://user-images.githubusercontent.com/46691734/53382553-b17e9b00-3942-11e9-9a0c-b3b8ccb995dd.PNG">
 
 ### Analog In-Out Serial
 
